@@ -1,0 +1,49 @@
+{
+  "lstm_rul": {
+    "mae": 5.525,
+    "rmse": 8.4148
+  },
+  "random_forest_health": {
+    "accuracy": 0.9161,
+    "f1_weighted": 0.9153,
+    "classification_report": {
+      "Healthy": {
+        "precision": 0.9490554539914686,
+        "recall": 0.9594627895515032,
+        "f1-score": 0.954230745665094,
+        "support": 8116.0
+      },
+      "Warning": {
+        "precision": 0.7656157049375372,
+        "recall": 0.7362700228832952,
+        "f1-score": 0.7506561679790026,
+        "support": 1748.0
+      },
+      "Critical": {
+        "precision": 0.8612903225806452,
+        "recall": 0.8042168674698795,
+        "f1-score": 0.8317757009345794,
+        "support": 332.0
+      },
+      "accuracy": 0.9161435857198902,
+      "macro avg": {
+        "precision": 0.8586538271698837,
+        "recall": 0.8333165599682261,
+        "f1-score": 0.8455542048595586,
+        "support": 10196.0
+      },
+      "weighted avg": {
+        "precision": 0.9147487940292612,
+        "recall": 0.9161435857198902,
+        "f1-score": 0.9153426094699373,
+        "support": 10196.0
+      }
+    }
+  },
+  "isolation_forest": {
+    "contamination": 0.15,
+    "anomaly_ratio": 0.0562,
+    "n_anomalies": 573,
+    "n_normal": 9623
+  }
+}

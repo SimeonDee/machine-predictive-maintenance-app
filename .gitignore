@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+
+# # Model artifacts (large binary files)
+# models/**/*.keras
+# models/**/*.joblib
+# !models/registry.json
+# !models/**/metrics.json
+# !models/**/training_history.json
+# !models/**/rul_clip.json
+
+# # Data
+# data/raw/
+data/processed/*.npy
+
+# # Plots (generated)
+# models/**/plots/
+
+# OS files
+Thumbs.db
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+*.tar.gz
+*.whl

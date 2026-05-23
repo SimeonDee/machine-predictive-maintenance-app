@@ -1,0 +1,30 @@
+{
+  "versions": [
+    {
+      "version": "v1",
+      "name": "Baseline",
+      "description": "Initial models with default hyperparameters. RF accuracy 66.4%, LSTM MAE 10.35",
+      "date": "2026-05-21",
+      "metrics": {
+        "lstm_mae": 10.346,
+        "lstm_rmse": 13.9756,
+        "rf_accuracy": 0.6641,
+        "rf_f1": 0.6665
+      },
+      "is_active": false
+    },
+    {
+      "version": "v2",
+      "name": "Improved",
+      "description": "XGBoost + BiLSTM + re-derived health labels. RF acc 91.6%, LSTM MAE 5.53",
+      "date": "2026-05-22",
+      "metrics": {
+        "lstm_mae": 5.525,
+        "lstm_rmse": 8.4148,
+        "rf_accuracy": 0.9161,
+        "rf_f1": 0.9153
+      },
+      "is_active": true
+    }
+  ]
+}

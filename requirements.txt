@@ -1,0 +1,40 @@
+# Jupyter
+ipykernel
+jupyter
+nbformat
+
+# ML / Data Science
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+joblib
+
+# Feature Engineering
+scipy
+
+# Explainability
+llvmlite==0.43.0
+numba==0.60.0
+shap
+
+# Backend API
+fastapi
+uvicorn
+pydantic
+
+# HTTP / Data Download
+requests
+kagglehub
+
+# Database
+aiosqlite
+sqlalchemy
+
+# Testing
+pytest
+httpx
+pytest-asyncio
