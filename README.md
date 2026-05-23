@@ -44,11 +44,43 @@ The system consists of a machine learning pipeline, a FastAPI inference backend,
 
 ---
 
+## Screenshots
+
+### Splash Screen
+![Splash Screen – Dark Mode](screenshots/Splash_screen_dark_mode.png)
+
+### Dashboard
+![Dashboard – Dark Mode](screenshots/dashboard_dark_mode.png)
+
+### Predictions
+| Dark Mode | Light Mode |
+|-----------|------------|
+| ![Prediction – Dark](screenshots/prediction_dark_mode.png) | ![Prediction – Light](screenshots/prediction_light_mode.png) |
+
+### Model Performance
+| View | Screenshot |
+|------|------------|
+| Performance Overview | ![Performance View 1](screenshots/model_performance_view1_dark_mode.png) |
+| Detailed Metrics | ![Performance View 2](screenshots/model_performance_view2_dark_mode.png) |
+| Visualization Reports | ![Viz Reports – Light](screenshots/performance_viz_reports_light_mode.png) |
+
+### Model Versions
+| Dark Mode | Light Mode |
+|-----------|------------|
+| ![Versions View 1 – Dark](screenshots/model_versions_view1_dark_mode.png) | ![Versions View 1 – Light](screenshots/model_versions_view1_light_mode.png) |
+| ![Versions View 2 – Dark](screenshots/model_versions_view2_dark_mode.png) | ![Versions View 2 – Light](screenshots/model_versions_view2_light_mode.png) |
+
+### About
+![About – Dark Mode](screenshots/about_project_dark_mode.png)
+![About – Dark Mode (cont.)](screenshots/about_project_dark_mode2.png)
+
+---
+
 ## Quick Start
 
 ### Prerequisites
 
-- Python 3.10+
+- Python 3.12+
 - Node.js 18+
 
 ### 1. Clone & Setup
@@ -58,7 +90,7 @@ git clone <repository-url>
 cd machine-anomaly-detection
 
 # Python environment
-python -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate    # macOS/Linux
 pip install -r requirements.txt
 ```
